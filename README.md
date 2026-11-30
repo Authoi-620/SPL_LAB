@@ -5,13 +5,13 @@ Welcome to my programming practice repository!
 
 ## Student Information
 
-- **Name:Tamim Tuj Jahan Authoi**
-- **Student ID:0112620693**
-- **Section:O**
-- **Course: CSE 1112**
-- **Course Title:Structured Programming Language Laboratory** 
-- **Trimester:2nd**
-- **Instructor:Hamudi Hasan Sonnet**
+- **Name:**
+- **Student ID:**
+- **Section:**
+- **Course:** CSE 1112
+- **Course Title:** Structured Programming Language Laboratory
+- **Trimester:**
+- **Instructor:**
 
 ## About This Repository
 
